@@ -1,0 +1,5 @@
+{
+  "name": "ArenaLLM",
+  "description": "A fully responsive, offline-first web application to track the daily performance of various LLM models. Users can add new days, add custom LLMs, and input scores to see a dynamic win/loss status for each day.",
+  "requestFramePermissions": []
+}
